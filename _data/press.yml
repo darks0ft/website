@@ -145,6 +145,12 @@
   type: quote
   year: 2024
 
+- text: "Grayscale (2023) peaked at #7 on the college and community radio chart"
+  outlet: "NACC Top 200"
+  url: "https://www.naccchart.com/web/index.php?r=chart%2Fsummary&weekEnding=357&ncom_next=&genre=1"
+  type: airplay
+  year: 2024
+
 - text: "Top 10 albums of 2023"
   outlet: "JanglePopHub"
   url: https://janglepophub.home.blog/2023/12/28/janglepophub-oscars-2023-top-30-albums/
@@ -212,6 +218,12 @@
   type: quote
   year: 2023
 
+- text: "Beigeification (2023) was the #1 most added album and peaked at #9"
+  outlet: "NACC Top 200"
+  url: "https://www.naccchart.com/web/index.php?r=chart%2Fsummary&weekEnding=311&ncom_next=&genre=1"
+  type: airplay
+  year: 2023
+
 - text: "\"aching guitar chords and hushed, velvety vocals\""
   outlet: "The Big Takeover, edition #91"
   url: https://twitter.com/DARKS0FT/status/1603751935462588416
@@ -241,6 +253,18 @@
   url: https://post-punk.com/seattle-shoegaze-act-darksoft-debuts-video-for-looking-backward-from-new-album-cryo/
   type: quote
   year: 2022  # inferred
+
+- text: "Darksoft’s Two Minute Takeover [Video]"
+  outlet: "NACC (North American College & Community Radio Chart)"
+  url: https://www.youtube.com/watch?v=IMdrUtgbHxA
+  type: airplay
+  year: 2022
+
+- text: "Cryo (2022) peaked at #41 on the college and community radio chart"
+  outlet: "NACC Top 200"
+  url: "https://www.naccchart.com/web/index.php?r=chart%2Fsummary&weekEnding=263&ncom_next=&genre=1"
+  type: airplay
+  year: 2022
 
 - text: "Ep 72: Darksoft [Podcast]"
   outlet: "Sound Pollution"
