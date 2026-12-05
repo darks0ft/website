@@ -1,9 +1,15 @@
 # Press quotes, interviews and features, newest first.
 # The homepage press section and the /press/ page are rendered from this file.
 #   text:  a quote (in quotation marks) or a headline / feature title, shown as written
-#   type:  quote | interview | session | feature   (used to group the Press page)
+#   type:  quote | interview | session | feature | airplay   (used to group the Press page)
 #   year:  publication year; years marked `# inferred` come from the entry's place in the list
 #   featured: true  shows the entry on the homepage (keep it to three)
+
+- text: "“Out Of Sight Out Of Mind” on Episode 19, a late-night downtempo show out of Las Vegas"
+  outlet: "EKHO Sonic Chill"
+  url: https://ekhosonicchill.com/artists/darksoft/
+  type: airplay
+  year: 2026
 
 - text: "Live Concert Review: I Have a Dream Pop Festival NYC 2026 at Piano’s"
   outlet: "The Joy of Violent Movement"

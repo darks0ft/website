@@ -11,6 +11,7 @@ body_class: "press-page"
   {%- assign interviews = site.data.press | where: "type", "interview" -%}
   {%- assign sessions = site.data.press | where: "type", "session" -%}
   {%- assign features = site.data.press | where: "type", "feature" -%}
+  {%- assign airplay = site.data.press | where: "type", "airplay" -%}
 
   <section class="page-wrapper" id="press">
     <h1 class="page-title">Press</h1>
@@ -34,6 +35,11 @@ body_class: "press-page"
 
     <h3 class="press-group">In-Studio Sessions</h3>
     {% for item in sessions %}
+      {% include press-quote.html item=item %}
+    {% endfor %}
+
+    <h3 class="press-group">Radio Play</h3>
+    {% for item in airplay %}
       {% include press-quote.html item=item %}
     {% endfor %}
   </section>
