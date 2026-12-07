@@ -1,0 +1,116 @@
+# Merch page (/merch/). Each list renders as its own section on merch.html.
+# Images: `img` is the fallback file, `img_modern` the smaller WebP/AVIF version (optional).
+# Buttons: one per format or product link. The first button's url is also the image link.
+
+# The big section at the top of the page
+featured:
+  title: Ultraview
+  note: "New album, out February 12, 2027. The vinyl and CD are made to order and shipped worldwide, so you can order yours now."
+  url: https://elasticstage.com/darksoft/releases/ultraview-album
+  presave: https://open.spotify.com/prerelease/5zv5cgrEU5SxtkwMpnHGK6
+  images:
+    - img: /assets/Ultraview-Vinyl-Darksoft-Mockup.png
+      img_modern: /assets/Ultraview-Vinyl-Darksoft-Mockup.webp
+      alt: "Darksoft Ultraview vinyl"
+      label: Order the vinyl
+    - img: /assets/Ultraview-CD-Darksoft-Mockup.png
+      img_modern: /assets/Ultraview-CD-Darksoft-Mockup.webp
+      alt: "Darksoft Ultraview CD"
+      label: Order the CD
+
+# Physical releases you can buy now
+releases:
+  - title: Everydayness
+    meta: "2026 · Vinyl and CD on ElasticStage"
+    img: /assets/Everydayness-Vinyl-Darksoft-Mockup.png
+    img_modern: /assets/Everydayness-Vinyl-Darksoft-Mockup.webp
+    alt: "Darksoft Everydayness vinyl"
+    buttons:
+      - label: Vinyl
+        url: https://elasticstage.com/darksoft/releases/everydayness-album
+      - label: CD
+        url: https://elasticstage.com/darksoft/releases/everydayness-album
+  - title: Rationalism
+    meta: "2025 · Tape on Spirit Goth Records"
+    img: /assets/Rationalism-Tape-Darksoft.png
+    img_modern: /assets/Rationalism-Tape-Darksoft.webp
+    alt: "Darksoft Rationalism cassette tape in blue"
+    buttons:
+      - label: Tape
+        url: https://spiritgoth.com/products/sg76-darksoft-rationalism
+  - title: Relativism
+    meta: "2024 · Tape and CD on Spirit Goth Records"
+    img: /assets/Relativism-Tape-Darksoft.png
+    img_modern: /assets/Relativism-Tape-Darksoft.webp
+    alt: "Darksoft Relativism cassette tape in pink"
+    buttons:
+      - label: Tape
+        url: https://spiritgoth.com/products/sg66-darksoft-relativism
+      - label: CD
+        url: https://spiritgoth.com/products/sg66-darksoft-relativism
+  - title: Grayscale
+    meta: "2023 · Tape on Spirit Goth Records"
+    img: /assets/Grayscale-Tape-Darksoft.png
+    img_modern: /assets/Grayscale-Tape-Darksoft.webp
+    alt: "Darksoft Grayscale cassette tape in gray"
+    buttons:
+      - label: Tape
+        url: https://spiritgoth.com/products/sg63-darksoft-grayscale
+
+# Albums waiting on an ElasticStage re-release. When one goes up, move it to `releases`
+# with its ElasticStage buttons.
+coming_soon:
+  - title: Beigeification
+    meta: "2023"
+    img: /assets/Beigeification-Vinyl-Darksoft-Mockup.png
+    img_modern: /assets/Beigeification-Vinyl-Darksoft-Mockup.webp
+    alt: "Darksoft Beigeification vinyl render"
+  - title: Cryo
+    meta: "2022"
+    img: /assets/Cryo-Vinyl-Darksoft-Mockup.png
+    img_modern: /assets/Cryo-Vinyl-Darksoft-Mockup.webp
+    alt: "Darksoft Cryo vinyl render"
+  - title: Meltdown
+    meta: "2020"
+    img: /assets/Meltdown-Vinyl-Darksoft-Mockup.png
+    img_modern: /assets/Meltdown-Vinyl-Darksoft-Mockup.webp
+    alt: "Darksoft Meltdown vinyl render"
+  - title: Brain
+    meta: "2018"
+    img: /assets/Brain-Vinyl-Darksoft-Mockup.png
+    img_modern: /assets/Brain-Vinyl-Darksoft-Mockup.webp
+    alt: "Darksoft Brain vinyl render"
+
+apparel:
+  - title: Smiley T-Shirt
+    meta: "Printful"
+    img: /assets/Darksoft%20smiley%20t-shirt%20fallback.png
+    img_modern: /assets/Darksoft%20smiley%20t-shirt.avif
+    alt: "Beige Darksoft smiley T-shirt"
+    buttons:
+      - label: Shop
+        url: https://darksoft.printful.me/product/darksoft-t-shirt-smiley
+  - title: Smiley Dad Hat
+    meta: "Printful"
+    img: /assets/Darksoft%20smiley%20dad%20hat%20front%20fallback.png
+    img_modern: /assets/Darksoft%20smiley%20dad%20hat%20front.avif
+    alt: "Beige Darksoft smiley dad hat"
+    buttons:
+      - label: Shop
+        url: https://darksoft.printful.me/product/darksoft-beige-dad-hat
+  - title: Everydayness T-Shirt
+    meta: "Printful"
+    img: /assets/Darksoft_Everydayness_T_Shirt.png
+    img_modern: /assets/Darksoft_Everydayness_T_Shirt.avif
+    alt: "Darksoft Everydayness T-shirt"
+    buttons:
+      - label: Shop
+        url: https://darksoft.printful.me/product/darksoft-everydayness-t-shirt
+  - title: Logo T-Shirt
+    meta: "Spirit Goth Records"
+    img: /assets/Darksoft%20t-shirt%20merch%20fallback.png
+    img_modern: /assets/Darksoft%20t-shirt%20merch.avif
+    alt: "Black Darksoft logo T-shirt"
+    buttons:
+      - label: Shop
+        url: https://spiritgoth.com/products/darksoft-t-shirt

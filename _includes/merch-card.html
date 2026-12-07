@@ -1,0 +1,35 @@
+{%- comment -%}
+  One merch page card, from an entry in _data/merch.yml.
+  Parameters:
+    item   the entry (title, meta, img, img_modern, alt, buttons)
+    soon   true for a "Re-release coming soon" card (no buy buttons)
+{%- endcomment -%}
+{%- assign item = include.item -%}
+{%- assign link = item.buttons.first.url -%}
+{%- capture picture -%}
+<picture>
+  {%- if item.img_modern %}
+  <source srcset="{{ item.img_modern }}" type="image/{% if item.img_modern contains '.avif' %}avif{% else %}webp{% endif %}">
+  {%- endif %}
+  <img src="{{ item.img }}" alt="{{ item.alt }}" loading="lazy">
+</picture>
+{%- endcapture -%}
+<div class="merch-item{% if include.soon %} merch-item-soon{% endif %}">
+  {%- if include.soon %}
+  <div class="merch-image">
+    {{ picture }}
+    <span class="merch-badge">Re-release coming soon</span>
+  </div>
+  {%- else %}
+  <a class="merch-image" href="{{ link }}" target="_blank" rel="noopener">{{ picture }}</a>
+  {%- endif %}
+  <h3>{{ item.title }}</h3>
+  <p class="merch-meta">{{ item.meta }}</p>
+  {%- unless include.soon %}
+  <div class="merch-buttons">
+    {%- for button in item.buttons %}
+    <a class="cta-button cta-button-outline" href="{{ button.url }}" target="_blank" rel="noopener">{{ button.label }}</a>
+    {%- endfor %}
+  </div>
+  {%- endunless %}
+</div>

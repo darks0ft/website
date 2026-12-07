@@ -1,130 +1,93 @@
 ---
 layout: default
-title: "Darksoft Merch — Official Shirts, Vinyl, CDs, Hats & Apparel"
-description: "Shop official Darksoft merch including Vinyl, CDs, Everydayness T-shirts, dad hats, logo shirts, and dream-pop inspired apparel. Worldwide shipping. Support the project by picking up exclusive on-demand items."
-og_title: "Darksoft Merch — Official Apparel, Hats & Shirts"
-og_description: "Shop official Darksoft merch including Everydayness T-shirts, CDs, vinyl, hats, logo shirts, and exclusive apparel. Worldwide shipping."
+title: "Darksoft Merch — Ultraview Vinyl & CD, Tapes, Shirts & Hats"
+description: "Shop official Darksoft merch: Ultraview and Everydayness on vinyl and CD, Rationalism, Relativism and Grayscale on tape, plus smiley shirts, dad hats and logo tees. Worldwide shipping."
+og_title: "Darksoft Merch — Vinyl, CDs, Tapes & Apparel"
+og_description: "Order the new Darksoft album Ultraview on vinyl and CD, pick up Spirit Goth tapes, and shop smiley shirts, dad hats and logo tees. Worldwide shipping."
 permalink: /merch/
 head_extra: merch.html
 ---
+{%- assign merch = site.data.merch -%}
+{%- assign featured = merch.featured -%}
 
-  <section class="page-wrapper">
-    <h1 class="page-title">Darksoft Merch</h1>
-<p>Shop official Darksoft merch: CDs, vinyl, T-shirts, hats, and exclusive apparel. All items ship worldwide and support the project directly.</p>
-
-<div class="merch-gallery">
-
-  <!-- Everydayness CD -->
-<div>
-  <a href="https://elasticstage.com/darksoft/releases/everydayness-album" target="_blank" rel="noopener">
-    <picture>
-      <source srcset="/assets/Everydayness-CD-Darksoft-Mockup.webp" type="image/webp">
-      <img src="/assets/Everydayness-CD-Darksoft-Mockup.png" alt="Darksoft Everydayness CD">
-    </picture>
-  </a>
-  <p class="merch-description">
-    <a href="https://elasticstage.com/darksoft/releases/everydayness-album" target="_blank" rel="noopener">
-      Darksoft — Everydayness CD
+<section class="page-wrapper merch-page">
+  <h1 class="page-title">Darksoft Merch</h1>
+  <p>Vinyl, CDs, tapes, shirts and hats. Everything ships worldwide, and every order supports the project directly.</p>
+  <nav class="merch-jump" aria-label="Merch sections">
+    <a class="merch-jump-tile" href="#ultraview">
+      <span class="merch-jump-icons">{% include merch-icon.html name="ultraview" %}</span>
+      <span class="merch-jump-label">Ultraview</span>
+      <span class="merch-jump-sub">New album on vinyl and CD</span>
     </a>
+    <a class="merch-jump-tile" href="#physical-releases">
+      <span class="merch-jump-icons">{% include merch-icon.html name="tape" %}{% include merch-icon.html name="cd" %}{% include merch-icon.html name="vinyl" %}</span>
+      <span class="merch-jump-label">Physical Releases</span>
+      <span class="merch-jump-sub">Vinyl, CDs and tapes</span>
+    </a>
+    <a class="merch-jump-tile" href="#apparel">
+      <span class="merch-jump-icons">{% include merch-icon.html name="hat" %}{% include merch-icon.html name="shirt" %}</span>
+      <span class="merch-jump-label">Apparel</span>
+      <span class="merch-jump-sub">Shirts and hats</span>
+    </a>
+  </nav>
+
+  <!-- Featured: Ultraview -->
+  <section id="ultraview" class="merch-featured">
+    <p class="merch-kicker">New album</p>
+    <h2>{{ featured.title }}</h2>
+    <div class="merch-featured-images">
+      {%- for image in featured.images %}
+      <a href="{{ featured.url }}" target="_blank" rel="noopener">
+        <picture>
+          <source srcset="{{ image.img_modern }}" type="image/webp">
+          <img src="{{ image.img }}" alt="{{ image.alt }}">
+        </picture>
+      </a>
+      {%- endfor %}
+    </div>
+    <p class="merch-featured-note">{{ featured.note }}</p>
+    <div class="merch-buttons">
+      {%- for image in featured.images %}
+      <a class="cta-button" href="{{ featured.url }}" target="_blank" rel="noopener">{{ image.label }}</a>
+      {%- endfor %}
+      <a class="cta-button cta-button-outline" href="{{ featured.presave }}" target="_blank" rel="noopener">Pre-save on Spotify</a>
+    </div>
+  </section>
+
+  <!-- Physical releases -->
+  <section id="physical-releases" class="merch-section">
+    <h2>Physical Releases</h2>
+    <p>Vinyl and CDs made to order by ElasticStage, and limited-run tapes from Spirit Goth Records.</p>
+    <div class="merch-grid">
+      {%- for item in merch.releases %}
+      {% include merch-card.html item=item %}
+      {%- endfor %}
+    </div>
+
+    <h3 class="merch-subhead">Re-releases coming soon</h3>
+    <p>Physical releases for these four are off the shelves while they move to a new home. <a href="#newsletter">Join the newsletter</a> to hear when they're back.</p>
+    <div class="merch-grid">
+      {%- for item in merch.coming_soon %}
+      {% include merch-card.html item=item soon=true %}
+      {%- endfor %}
+    </div>
+  </section>
+
+  <!-- Apparel -->
+  <section id="apparel" class="merch-section">
+    <h2>Apparel</h2>
+    <p>Smiley shirts and hats, the Everydayness tee and the classic logo shirt.</p>
+    <div class="merch-grid">
+      {%- for item in merch.apparel %}
+      {% include merch-card.html item=item %}
+      {%- endfor %}
+    </div>
+  </section>
+
+  <p class="merch-fineprint">
+    Vinyl and CDs are made to order by ElasticStage. Tapes, the Relativism CD and the logo shirt come from Spirit Goth Records.
+    Smiley and Everydayness apparel is printed on demand by Printful. All three ship worldwide.
   </p>
-</div>
 
-<!-- Everydayness Vinyl -->
-<div>
-  <a href="https://elasticstage.com/darksoft/releases/everydayness-album" target="_blank" rel="noopener">
-    <picture>
-      <source srcset="/assets/Everydayness-Vinyl-Darksoft-Mockup.webp" type="image/webp">
-      <img src="/assets/Everydayness-Vinyl-Darksoft-Mockup.png" alt="Darksoft Everydayness Vinyl">
-    </picture>
-  </a>
-  <p class="merch-description">
-    <a href="https://elasticstage.com/darksoft/releases/everydayness-album" target="_blank" rel="noopener">
-      Darksoft — Everydayness Vinyl
-    </a>
-  </p>
-</div>
-  
-  <!-- Everydayness T-Shirt (NEW) -->
-  <div>
-    <a href="https://darksoft.printful.me/product/darksoft-everydayness-t-shirt" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="/assets/Darksoft_Everydayness_T_Shirt.avif" type="image/avif">
-        <img src="/assets/Darksoft_Everydayness_T_Shirt.png" alt="Darksoft Everydayness T-Shirt">
-      </picture>
-    </a>
-    <p class="merch-description">
-      <a href="https://darksoft.printful.me/product/darksoft-everydayness-t-shirt" target="_blank" rel="noopener">
-        Darksoft Everydayness T-Shirt
-      </a>
-    </p>
-  </div>
-
-  <!-- Everydayness Hat (NEW) -->
-  <div>
-    <a href="https://darksoft.printful.me/product/darksoft-everydayness-hat" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="/assets/Darksoft_Everydayness_Hat.avif" type="image/avif">
-        <img src="/assets/Darksoft_Everydayness_Hat.png" alt="Darksoft Everydayness Hat">
-      </picture>
-    </a>
-    <p class="merch-description">
-      <a href="https://darksoft.printful.me/product/darksoft-everydayness-hat" target="_blank" rel="noopener">
-        Darksoft Everydayness Hat
-      </a>
-    </p>
-  </div>
-  
-  <!-- Beige Hat -->
-  <div>
-    <a href="https://darksoft.printful.me/product/darksoft-beige-dad-hat" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="/assets/Darksoft%20smiley%20dad%20hat%20front.avif" type="image/avif">
-        <img src="/assets/Darksoft%20smiley%20dad%20hat%20front%20fallback.png" alt="Beige Darksoft Dad Hat">
-      </picture>
-    </a>
-    <p class="merch-description">
-      <a href="https://darksoft.printful.me/product/darksoft-beige-dad-hat" target="_blank" rel="noopener">
-        Beige Darksoft Dad Hat
-      </a>
-    </p>
-  </div>
-
-  <!-- Beige Smiley T-Shirt -->
-  <div>
-    <a href="https://darksoft.printful.me/product/darksoft-t-shirt-smiley" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="/assets/Darksoft%20smiley%20t-shirt.avif" type="image/avif">
-        <img src="/assets/Darksoft%20smiley%20t-shirt%20fallback.png" alt="Darksoft Smiley T-Shirt">
-      </picture>
-    </a>
-    <p class="merch-description">
-      <a href="https://darksoft.printful.me/product/darksoft-t-shirt-smiley" target="_blank" rel="noopener">
-        Darksoft Smiley T-Shirt
-      </a>
-    </p>
-  </div>
-
-  <!-- Logo T-Shirt (Spirit Goth) -->
-  <div>
-    <a href="https://spiritgoth.com/products/darksoft-t-shirt" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="/assets/Darksoft%20t-shirt%20merch.avif" type="image/avif">
-        <img src="/assets/Darksoft%20t-shirt%20merch%20fallback.png" alt="Darksoft Logo T-Shirt">
-      </picture>
-    </a>
-    <p class="merch-description">
-      <a href="https://spiritgoth.com/products/darksoft-t-shirt" target="_blank" rel="noopener">
-        Darksoft Logo T-Shirt
-      </a>
-    </p>
-  </div>
-
-</div>
-
-    <br>
-    <br>
-    <br>
-<p class="merch-description">
-  Official Darksoft merch is printed on-demand through our partner Printful. Shirts and hats are available worldwide, with secure checkout and fast fulfillment. 
-  Explore the complete Darksoft merch line including logo shirts and limited-edition accessories.
-</p>  </section>
+  {% include newsletter-block.html section_id="newsletter" section_class="merch-newsletter" %}
+</section>
