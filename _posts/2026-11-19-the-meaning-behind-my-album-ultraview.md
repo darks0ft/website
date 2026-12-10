@@ -69,17 +69,11 @@ For the mix, I worked with [Brian Fisher](https://briankfisher.com/work), the hi
 
 Overall, I'm proud of this record. I intentionally tried to stay on the lighter side and make it more uplifting than some of my other records. It carries more of a major key tone throughout.
 
-It's sweet yet bittersweet, chill but drivey, ordinary but dreamy, spiritual yet corporeal. Hopefully, it gives you a little distance from everything, like an out-of-body experience.
-
 I created an [inspiration playlist for *Ultraview*](https://open.spotify.com/playlist/3PkxATbx5ezLnYxB3n058g). It has some of the tones, effects and styles I was thinking of when I wrote this and was preparing to have it mixed.
 
 ## The view from the clouds
 
-I'll exit on one thought that only came to me after finishing this project.
-
 When the world was less mapped and connected, there was an excitement in the great unknown. There was a kind of primordial serendipity that naturally threw people into distant lands or into one another like particles in the wind. Sometimes, getting lost was how you found something new.
-
-Now, the world is less random. Earth has been charted. Technology tells us where to go, what to do and who to meet. Things are nicely cataloged, tagged, planned and packaged. Everyone is in a lane.
 
 I hope one message from *Ultraview* is to remember to put it all down sometimes, step away and, if you have the means, make space to wander into the unknown. You might just reach a new high you never knew existed.
 
