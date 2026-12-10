@@ -5,6 +5,18 @@
 #   year:  publication year; years marked `# inferred` come from the entry's place in the list
 #   featured: true  shows the entry on the homepage (keep it to three)
 
+- text: "Year in Review: Vanyaland’s Favorite Homegrown Songs of 2026 (“Spend Your Days”)"
+  outlet: "Vanyaland"
+  url: https://vanyaland.com/2026/12/09/year-in-review-vanyalands-favorite-homegrown-songs-of-2026/
+  type: feature
+  year: 2026
+
+- text: "\"Annie Dillard’s wisdom, but make it sound like The Cure on a rare day when Robert Smith’s kinda happy\""
+  outlet: "Vanyaland"
+  url: https://vanyaland.com/2026/12/09/year-in-review-vanyalands-favorite-homegrown-songs-of-2026/
+  type: quote
+  year: 2026
+
 - text: "“Out Of Sight Out Of Mind” on Episode 19, a late-night downtempo show out of Las Vegas"
   outlet: "EKHO Sonic Chill"
   url: https://ekhosonicchill.com/artists/darksoft/
